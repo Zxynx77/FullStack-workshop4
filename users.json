@@ -1,0 +1,23 @@
+[
+    {
+        "id": "69378ecb1510d",
+        "name": "Samir",
+        "email": "samir@gmail.com",
+        "password": "$2y$10$.40PqZ64D\/5Mmj9ja2AuEeHJW.limWsm6349N4lb1KrSadYCUu9X6",
+        "registered_at": "2025-12-09 03:51:55"
+    },
+    {
+        "id": "6937948ada4fa",
+        "name": "awdawd",
+        "email": "awdawd@gmai.com",
+        "password": "$2y$10$Ng.LDqoZelIAzJbwrGwsEOuQ5g8qKEqt0PGZuCVpwTFeu7RSrKMiC",
+        "registered_at": "2025-12-09 04:16:26"
+    },
+    {
+        "id": "693fbf8ca6077",
+        "name": "samir karki",
+        "email": "samir@gmail.com",
+        "password": "$2y$10$D91FyQcil\/ZlboaCvKQhj.uNpbUdqlpyaZtUou0GLj8wyZsIqcIMu",
+        "registered_at": "2025-12-15 08:58:04"
+    }
+]
